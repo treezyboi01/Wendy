@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170b20">
+<title>For Wendy ❤️</title>
+<style>
+:root{--pink:#ff79b9;--rose:#ffb0d0;--cream:#fff0f6}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;overflow-x:hidden;overflow-y:auto;background:radial-gradient(ellipse at 50% 35%,#512044 0%,#24112c 48%,#100b1c 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;display:grid;place-items:center;text-align:center}
+#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.star{position:absolute;width:3px;height:3px;background:#fff;border-radius:50%;opacity:.7;animation:twinkle 2.5s infinite alternate}
+@keyframes twinkle{to{opacity:.15;transform:scale(.5)}}
+main{position:relative;z-index:2;width:min(92vw,700px);padding:28px 20px 54px}
+.flower-wrap{height:270px;display:grid;place-items:center;margin:0 auto 10px}
+svg{width:min(75vw,270px);height:270px;overflow:visible}
+.draw{fill:none;stroke:#9ee5a9;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:700;stroke-dashoffset:700;animation:draw 4.5s ease forwards}
+.petal{fill:#ff79b9;stroke:#ffd0e3;stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center;animation:bloom .8s ease forwards}
+.p1{animation-delay:2.2s}.p2{animation-delay:2.45s}.p3{animation-delay:2.7s}.p4{animation-delay:2.95s}.p5{animation-delay:3.2s}.p6{animation-delay:3.45s}
+.center{fill:#ffd76b;opacity:0;animation:appear .8s 3.7s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes bloom{0%{opacity:0;transform:scale(.1)}100%{opacity:1;transform:scale(1)}}
+@keyframes appear{to{opacity:1}}
+h1{font-size:clamp(2rem,7vw,3.4rem);margin:8px 0 12px;color:#ffd8e9;text-shadow:0 0 22px #ff5da7;opacity:0;animation:rise 1.2s 4s forwards}
+.subtitle{font-size:clamp(1.05rem,3.6vw,1.35rem);line-height:1.7;min-height:105px;color:#ffeaf3;opacity:0;animation:rise 1s 4.6s forwards}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+#message{transition:opacity .65s,transform .65s}
+#message.fade{opacity:0;transform:translateY(12px)}
+button{margin-top:16px;border:1px solid #ffc0da;background:linear-gradient(135deg,#ff75b4,#c63f86);color:white;border-radius:999px;padding:14px 28px;font-size:1rem;letter-spacing:.4px;cursor:pointer;box-shadow:0 8px 30px #ff5da744;transition:transform .2s}
+button:hover{transform:translateY(-3px) scale(1.03)}
+.final{display:none;font-size:clamp(2rem,8vw,4.3rem);font-weight:bold;color:#fff;text-shadow:0 0 15px #ff5da7,0 0 40px #ff5da7;line-height:1.25;animation:heartbeat 1.4s infinite}
+@keyframes heartbeat{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+.heart{position:fixed;bottom:-35px;color:#ff83ba;opacity:.75;animation:floatUp linear forwards;pointer-events:none}
+@keyframes floatUp{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+.small{font:12px Arial,sans-serif;color:#d7b5c9;opacity:.7;margin-top:24px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:28px 0 12px;text-align:left}
+.feature{background:#ffffff10;border:1px solid #ffc0da44;border-radius:18px;padding:17px;backdrop-filter:blur(8px)}
+.feature h2{font-size:1.15rem;margin:0 0 8px;color:#ffd8e9}.feature p{font:14px/1.55 Arial,sans-serif;color:#f8dce9;margin:6px 0}
+.feature button{margin:8px 5px 0 0;padding:10px 15px;font-size:.88rem}
+input[type=date],input[type=file]{max-width:100%;color:#ffeaf3;font:13px Arial,sans-serif;margin-top:8px}
+input[type=date]{background:#35182f;border:1px solid #ffc0da66;border-radius:9px;padding:9px}
+#photoPreview{display:none;width:100%;max-height:220px;object-fit:cover;border-radius:12px;margin-top:10px;border:1px solid #ffc0da66}
+.counter{font-size:1.35rem;color:#ffd8e9;font-weight:bold;margin-top:8px}
+.note{font-style:italic;color:#ffeaf3;min-height:45px}
+#hug{background:linear-gradient(135deg,#e65b9b,#8c3c91)}
+@media(max-height:700px){.flower-wrap{height:210px}svg{height:210px}.subtitle{min-height:80px}}
+@media(max-height:700px){.flower-wrap{height:210px}svg{height:210px}.subtitle{min-height:80px}}
+</style>
+</head>
+<body>
+<div id="sky"></div>
+<main>
+  <div class="flower-wrap" id="flower">
+    <svg viewBox="0 0 260 280" role="img" aria-label="A pink flower being drawn">
+      <path class="draw" d="M130 148 C126 185 143 213 126 264 M129 204 C103 181 83 187 72 176 C91 171 111 181 129 204 M132 224 C153 199 174 199 190 190 C182 212 157 220 132 224"/>
+      <path class="petal p1" d="M130 129 C91 105 91 66 130 45 C169 66 169 105 130 129Z"/>
+      <path class="petal p2" d="M130 129 C91 105 91 66 130 45 C169 66 169 105 130 129Z" transform="rotate(60 130 129)"/>
+      <path class="petal p3" d="M130 129 C91 105 91 66 130 45 C169 66 169 105 130 129Z" transform="rotate(120 130 129)"/>
+      <path class="petal p4" d="M130 129 C91 105 91 66 130 45 C169 66 169 105 130 129Z" transform="rotate(180 130 129)"/>
+      <path class="petal p5" d="M130 129 C91 105 91 66 130 45 C169 66 169 105 130 129Z" transform="rotate(240 130 129)"/>
+      <path class="petal p6" d="M130 129 C91 105 91 66 130 45 C169 66 169 105 130 129Z" transform="rotate(300 130 129)"/>
+      <circle class="center" cx="130" cy="129" r="17"/>
+    </svg>
+  </div>
+  <h1>Welcome, Wendy ❤️</h1>
+  <div class="subtitle" id="message">My beautiful Wendy, I made this little flower bloom just to remind you how much you mean to me. Every petal carries a little piece of my love. 🌷</div>
+  <button id="next">A little message for you 💌</button>
+  <div class="final" id="final">I LOVE YOU<br>SO MUCH, WENDY ❤️</div>
+  <div class="small" id="small">Made with love, just for you.</div>
+  <section class="features" aria-label="Little romantic surprises">
+    <div class="feature">
+      <h2>🎵 A little love melody</h2>
+      <p>Turn on a soft original melody while you read your messages.</p>
+      <button id="musicBtn" type="button">Play love melody ♫</button>
+    </div>
+    <div class="feature">
+      <h2>📸 Our favourite moment</h2>
+      <p>Add a photo of you two to make this page even more personal. The photo stays on this device.</p>
+      <input id="photoInput" type="file" accept="image/*" aria-label="Choose a photo">
+      <img id="photoPreview" alt="Your chosen memory">
+    </div>
+    <div class="feature">
+      <h2>⏳ Our special day</h2>
+      <p>Choose the date your story began and see how long you've been making memories.</p>
+      <input id="loveDate" type="date" aria-label="Your special date">
+      <div class="counter" id="dayCount">Every love story has a beautiful beginning. ❤️</div>
+    </div>
+    <div class="feature">
+      <h2>💌 A tiny reminder</h2>
+      <p class="note" id="littleNote">You are loved in the quiet moments, the happy moments and every moment in between.</p>
+      <button id="noteBtn" type="button">Another sweet note</button>
+      <button id="hug" type="button">Send Wendy a hug 🤗</button>
+    </div>
+  </section>
+</main>
+<script>
+const messages=[
+ "Wendy, if I could give you one thing in life, it would be the ability to see yourself through my eyes. Then you would understand just how precious and beautiful you are to me. ❤️",
+ "You make my days brighter without even trying. Just knowing that you are in my life gives my heart a reason to smile. ☀️",
+ "I don't need a perfect love story. I just want something real with you — to laugh together, grow together, support each other and keep choosing one another. 💞",
+ "Your happiness matters to me. On your good days, I want to celebrate with you; on your difficult days, I want to remind you that you don't have to face everything alone. 🤍",
+ "If I had to choose again, I would still want to get to know you, hear your stories, make memories with you and fall for you all over again. 🌹",
+ "You are more than a pretty face to me. I admire the person you are, the heart you have and all the little things that make you uniquely Wendy. 💗",
+ "I wish I could pause every beautiful moment with you and keep it forever. Until then, I'll keep making memories with you that my heart can revisit. ✨",
+ "Even when words fail me, please never doubt this: you are appreciated, cherished and loved more than you know. 🥹",
+ "I may not get everything right, but I promise to keep learning how to love you better, listen to you and show you that you matter. 💌",
+ "Thank you for being part of my world, Wendy. If love is a journey, I'm happy that I get to walk this part of it with you. 🌷"
+];
+let index=0;
+const message=document.getElementById('message');
+const button=document.getElementById('next');
+const final=document.getElementById('final');
+button.addEventListener('click',()=>{
+ if(index<messages.length){
+   message.classList.add('fade');
+   setTimeout(()=>{message.textContent=messages[index++];message.classList.remove('fade')},550);
+   button.textContent=index===messages.length?'One last thing… ❤️':'Next message 💗';
+ }else{
+   message.style.display='none';button.style.display='none';final.style.display='block';
+   document.getElementById('small').textContent='You are my favourite person, today and every day. ❤️';
+   for(let i=0;i<35;i++)setTimeout(makeHeart,i*90);
+ }
+});
+const sky=document.getElementById('sky');
+for(let i=0;i<55;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';sky.appendChild(s)}
+function makeHeart(){const h=document.createElement('span');h.className='heart';h.textContent=['❤','♥','♡'][Math.floor(Math.random()*3)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*24)+'px';h.style.animationDuration=(4+Math.random()*4)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),8500)}
+setInterval(()=>{if(Math.random()>.35)makeHeart()},900);
+// Original gentle melody generated in the browser; starts only after a tap.
+let audioCtx=null, melodyTimer=null, melodyOn=false, noteStep=0;
+const melody=[261.63,329.63,392.00,329.63,293.66,349.23,440.00,392.00];
+function playTone(freq){if(!audioCtx)return;const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=freq;gain.gain.setValueAtTime(.0001,audioCtx.currentTime);gain.gain.exponentialRampToValueAtTime(.045,audioCtx.currentTime+.08);gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.7);osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+.72)}
+document.getElementById('musicBtn').addEventListener('click',async()=>{const b=document.getElementById('musicBtn');if(!melodyOn){audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();await audioCtx.resume();melodyOn=true;playTone(melody[noteStep++%melody.length]);melodyTimer=setInterval(()=>playTone(melody[noteStep++%melody.length]),650);b.textContent='Pause love melody ♫'}else{clearInterval(melodyTimer);melodyOn=false;b.textContent='Play love melody ♫'}});
+document.getElementById('photoInput').addEventListener('change',e=>{const file=e.target.files&&e.target.files[0];if(!file)return;const img=document.getElementById('photoPreview');img.src=URL.createObjectURL(file);img.style.display='block'});
+const dateInput=document.getElementById('loveDate'),dayCount=document.getElementById('dayCount');
+ dateInput.addEventListener('change',()=>{if(!dateInput.value)return;const start=new Date(dateInput.value+'T00:00:00');const today=new Date();today.setHours(0,0,0,0);if(start>today){dayCount.textContent='That special day is still to come. ❤️';return}const days=Math.floor((today-start)/86400000);dayCount.textContent=days===0?'Your story begins today. ❤️':days+' beautiful day'+(days===1?'':'s')+' together ❤️'});
+const tinyNotes=['If I could send you one thing right now, it would be a hug that lasts until you feel completely loved. 🤗','You make my heart smile in ways I cannot always explain. 💗','I hope today gives you as many reasons to smile as you give me. 🌷','No distance or busy day can change how much you mean to me. ❤️','You are my favourite notification and my sweetest thought. 💌'];
+document.getElementById('noteBtn').addEventListener('click',()=>{const el=document.getElementById('littleNote');let next=tinyNotes[Math.floor(Math.random()*tinyNotes.length)];el.textContent=next});
+document.getElementById('hug').addEventListener('click',()=>{for(let i=0;i<24;i++)setTimeout(makeHeart,i*45);document.getElementById('littleNote').textContent='A big warm hug is on its way to you, Wendy. Imagine me holding you close. 🤗❤️'});
+</script>
+</body>
+</html>
